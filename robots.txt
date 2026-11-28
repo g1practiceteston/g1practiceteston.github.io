@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://g1practiceteston.github.io/sitemap.xml
